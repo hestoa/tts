@@ -1,0 +1,110 @@
+<root>
+	<styles>
+		<include src="file://{resources}/styles/custom_game/tts/tts.css" />
+	</styles>
+
+	<Panel class="VCRoot" hittest="false">
+		<Panel id="vc_root" class="VCWrap" hittest="false">
+			<Panel id="vc_yt_0" class="VCNotice">
+				<Panel class="VCSound">
+					<Panel class="VCSpeaker" />
+					<Panel class="VCWave1" />
+					<Panel class="VCWave2" />
+					<Panel class="VCWave3" />
+				</Panel>
+				<Panel class="VCAvatar" />
+				<Label class="VCText" text="{s:vc_name}" />
+			</Panel>
+			<Panel id="vc_yt_1" class="VCNotice">
+				<Panel class="VCSound">
+					<Panel class="VCSpeaker" />
+					<Panel class="VCWave1" />
+					<Panel class="VCWave2" />
+					<Panel class="VCWave3" />
+				</Panel>
+				<Panel class="VCAvatar" />
+				<Label class="VCText" text="{s:vc_name}" />
+			</Panel>
+			<Panel id="vc_yt_2" class="VCNotice">
+				<Panel class="VCSound">
+					<Panel class="VCSpeaker" />
+					<Panel class="VCWave1" />
+					<Panel class="VCWave2" />
+					<Panel class="VCWave3" />
+				</Panel>
+				<Panel class="VCAvatar" />
+				<Label class="VCText" text="{s:vc_name}" />
+			</Panel>
+			<Panel id="vc_yt_3" class="VCNotice">
+				<Panel class="VCSound">
+					<Panel class="VCSpeaker" />
+					<Panel class="VCWave1" />
+					<Panel class="VCWave2" />
+					<Panel class="VCWave3" />
+				</Panel>
+				<Panel class="VCAvatar" />
+				<Label class="VCText" text="{s:vc_name}" />
+			</Panel>
+			<Panel id="vc_yt_4" class="VCNotice">
+				<Panel class="VCSound">
+					<Panel class="VCSpeaker" />
+					<Panel class="VCWave1" />
+					<Panel class="VCWave2" />
+					<Panel class="VCWave3" />
+				</Panel>
+				<Panel class="VCAvatar" />
+				<Label class="VCText" text="{s:vc_name}" />
+			</Panel>
+			<Panel id="vc_tts_0" class="VCNotice">
+				<Panel class="VCSound">
+					<Panel class="VCSpeaker" />
+					<Panel class="VCWave1" />
+					<Panel class="VCWave2" />
+					<Panel class="VCWave3" />
+				</Panel>
+				<Panel class="VCAvatar" />
+				<Label class="VCText" text="{s:vc_name}" />
+			</Panel>
+			<Panel id="vc_tts_1" class="VCNotice">
+				<Panel class="VCSound">
+					<Panel class="VCSpeaker" />
+					<Panel class="VCWave1" />
+					<Panel class="VCWave2" />
+					<Panel class="VCWave3" />
+				</Panel>
+				<Panel class="VCAvatar" />
+				<Label class="VCText" text="{s:vc_name}" />
+			</Panel>
+			<Panel id="vc_tts_2" class="VCNotice">
+				<Panel class="VCSound">
+					<Panel class="VCSpeaker" />
+					<Panel class="VCWave1" />
+					<Panel class="VCWave2" />
+					<Panel class="VCWave3" />
+				</Panel>
+				<Panel class="VCAvatar" />
+				<Label class="VCText" text="{s:vc_name}" />
+			</Panel>
+			<Panel id="vc_tts_3" class="VCNotice">
+				<Panel class="VCSound">
+					<Panel class="VCSpeaker" />
+					<Panel class="VCWave1" />
+					<Panel class="VCWave2" />
+					<Panel class="VCWave3" />
+				</Panel>
+				<Panel class="VCAvatar" />
+				<Label class="VCText" text="{s:vc_name}" />
+			</Panel>
+			<Panel id="vc_tts_4" class="VCNotice">
+				<Panel class="VCSound">
+					<Panel class="VCSpeaker" />
+					<Panel class="VCWave1" />
+					<Panel class="VCWave2" />
+					<Panel class="VCWave3" />
+				</Panel>
+				<Panel class="VCAvatar" />
+				<Label class="VCText" text="{s:vc_name}" />
+			</Panel>
+		</Panel>
+	</Panel>
+</root>

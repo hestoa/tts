@@ -1,0 +1,36 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <AssemblyName>TTS</AssemblyName>
+    <RootNamespace>Tts</RootNamespace>
+    <LangVersion>latest</LangVersion>
+    <ModSharpVersion>2.1.228</ModSharpVersion>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="ModSharp.Sharp.Shared" Version="$(ModSharpVersion)" PrivateAssets="all" />
+    <PackageReference Include="ModSharp.Sharp.Modules.AdminManager.Shared" Version="$(ModSharpVersion)" PrivateAssets="all" />
+    <PackageReference Include="ModSharp.Sharp.Modules.ClientPreferences.Shared" Version="$(ModSharpVersion)" PrivateAssets="all" />
+    <PackageReference Include="ModSharp.Sharp.Modules.LocalizerManager.Shared" Version="$(ModSharpVersion)" PrivateAssets="all" />
+    <PackageReference Include="ModSharp.Sharp.Modules.TargetingManager.Shared" Version="$(ModSharpVersion)" PrivateAssets="all" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="shared\TTS.Shared.csproj" Private="false" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Remove="shared/**;hud/**" />
+    <None Remove="shared/**;hud/**" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="locales\tts.json" LogicalName="Tts.locales.tts.json" />
+    <None Include="assets\sapi_tts.ps1" CopyToOutputDirectory="PreserveNewest" Link="sapi_tts.ps1" />
+  </ItemGroup>
+
+</Project>

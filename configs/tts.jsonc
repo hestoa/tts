@@ -1,0 +1,40 @@
+{
+  "YtDlpPath": "bin/yt-dlp.exe",
+  "FfmpegPath": "bin/ffmpeg.exe",
+  "DenoPath": "bin/deno.exe",
+
+  "TtsEngine": "edge",
+  "EdgeVoice": "ko-KR-SunHiNeural",
+  "TtsVoices": [
+    { "Name": "선희 (여)", "Voice": "ko-KR-SunHiNeural" },
+    { "Name": "인준 (남)", "Voice": "ko-KR-InJoonNeural" },
+    { "Name": "현수 (남, 다국어)", "Voice": "ko-KR-HyunsuMultilingualNeural" },
+    { "Name": "Emma (여, 다국어)", "Voice": "en-US-EmmaMultilingualNeural" },
+    { "Name": "Andrew (남, 다국어)", "Voice": "en-US-AndrewMultilingualNeural" }
+  ],
+  "SapiVoice": "",
+  "TtsFallbackToSapi": true,
+
+  "ChatPrefix": "[TTS]",
+  "FallbackLanguage": "en-US",
+
+  "HudLayout": "panorama/layout/custom_game/tts/tts.xml",
+  "HudMusicName": "DJ · {requester}",
+  "HudTtsName": "TTS · {requester}",
+  "HudMusicAvatar": "AvatarMusic",
+  "HudTtsAvatar": "AvatarTts",
+  "HudSpeakerHoldMs": 600,
+  "HudOffsetY": 0,
+  "HudMaxRows": 3,
+  "MuteAllPollMs": 2000,
+
+  "MusicVolume": 0.35,
+  "TtsVolume": 1.0,
+
+  "OpusBitrate": 128000,
+  "OpusComplexity": 10,
+  "LeadFrames": 4,
+  "StartBufferMs": 400,
+
+  "AdminPermission": "tts:admin"
+}

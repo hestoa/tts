@@ -1,0 +1,199 @@
+.VCRoot, .VCWrap
+{
+    width: 100%;
+    height: 100%;
+}
+
+.VCNotice
+{
+    horizontal-align: left;
+    vertical-align: bottom;
+    margin-left: 2px;
+    margin-bottom: 96px;
+    height: 22px;
+    flow-children: right;
+    opacity: 0.0;
+    transition-property: opacity;
+    transition-duration: 0.3s;
+    transition-timing-function: linear;
+}
+
+.VCNotice.Speaking
+{
+    opacity: 1.0;
+    transition-duration: 0.2s;
+}
+
+.VCNotice.Slot1   { margin-bottom: 74px; }
+.VCNotice.Slot2   { margin-bottom: 52px; }
+.VCNotice.Slot3   { margin-bottom: 30px; }
+.VCNotice.Slot4   { margin-bottom: 8px; }
+.VCNotice.SlotOff { margin-bottom: -14px; opacity: 0.0; }
+
+.HUD_CHAT_VISIBLE .VCNotice
+{
+    opacity: 0.0;
+    transition-duration: 0.1s;
+}
+
+.VCSound
+{
+    vertical-align: center;
+    flow-children: right;
+}
+
+.VCSpeaker
+{
+    width: 24px;
+    height: 24px;
+    vertical-align: center;
+    margin-left: 6px;
+    background-image: url("s2r://panorama/images/icons/ui/sound_off.vsvg");
+    background-repeat: no-repeat;
+    background-position: 50% 50%;
+    background-size: 100% 100%;
+    img-shadow: 1px 1px 1px #00000040;
+}
+
+.VCWave1, .VCWave2, .VCWave3
+{
+    width: 6px;
+    height: 22px;
+    vertical-align: middle;
+    background-repeat: no-repeat;
+    background-position: 50% 50%;
+    background-size: 100% 100%;
+    img-shadow: 1px 1px 1px #00000040;
+    opacity: 0.0;
+}
+
+.VCWave1 { margin-left: -10px; background-image: url("s2r://panorama/images/icons/ui/sound_1.vsvg"); }
+.VCWave2 { margin-left: -4px;  background-image: url("s2r://panorama/images/icons/ui/sound_2.vsvg"); }
+.VCWave3 { margin-left: -4px;  background-image: url("s2r://panorama/images/icons/ui/sound_3.vsvg"); }
+
+.Speaking .VCWave1 { animation-name: VCWave1Anim; animation-duration: .4s; animation-timing-function: linear; animation-iteration-count: infinite; }
+.Speaking .VCWave2 { animation-name: VCWave2Anim; animation-duration: .4s; animation-timing-function: linear; animation-iteration-count: infinite; }
+.Speaking .VCWave3 { animation-name: VCWave3Anim; animation-duration: .4s; animation-timing-function: linear; animation-iteration-count: infinite; }
+
+@keyframes 'VCWave1Anim' { 0% { opacity: 0.0; } 40% { opacity: 1.0; } 100% { opacity: 1.0; } }
+@keyframes 'VCWave2Anim' { 0% { opacity: 0.0; } 40% { opacity: 0.0; } 70% { opacity: 1.0; } 100% { opacity: 1.0; } }
+@keyframes 'VCWave3Anim' { 0% { opacity: 0.0; } 70% { opacity: 0.0; } 100% { opacity: 1.0; } }
+
+.VCAvatar
+{
+    width: 22px;
+    height: 22px;
+    vertical-align: middle;
+    background-image: url("file://{images}/custom_game/tts/music.png");
+    background-repeat: no-repeat;
+    background-position: 50% 50%;
+    background-size: 100% 100%;
+}
+
+.AvatarMusic .VCAvatar
+{
+    background-image: url("file://{images}/custom_game/tts/music.png");
+    background-repeat: no-repeat;
+    background-position: 50% 50%;
+    background-size: 100% 100%;
+}
+
+.AvatarTts .VCAvatar
+{
+    background-image: url("file://{images}/custom_game/tts/tts.png");
+    background-repeat: no-repeat;
+    background-position: 50% 50%;
+    background-size: 100% 100%;
+}
+
+.VCText
+{
+    text-align: left;
+    vertical-align: center;
+    margin-left: 4px;
+    font-family: Stratum2, 'Arial Unicode MS';
+    font-size: 18px;
+    font-weight: medium;
+    color: white;
+    letter-spacing: 0px;
+    text-shadow: 1px 1px 1px 1.0 #000000aa;
+}
+
+.VCWrap.Off4  { transform: translateY(4px); }
+.VCWrap.Offm4 { transform: translateY(-4px); }
+.VCWrap.Off6  { transform: translateY(6px); }
+.VCWrap.Offm6 { transform: translateY(-6px); }
+.VCWrap.Off8  { transform: translateY(8px); }
+.VCWrap.Offm8 { transform: translateY(-8px); }
+.VCWrap.Off10  { transform: translateY(10px); }
+.VCWrap.Offm10 { transform: translateY(-10px); }
+.VCWrap.Off12  { transform: translateY(12px); }
+.VCWrap.Offm12 { transform: translateY(-12px); }
+.VCWrap.Off14  { transform: translateY(14px); }
+.VCWrap.Offm14 { transform: translateY(-14px); }
+.VCWrap.Off16  { transform: translateY(16px); }
+.VCWrap.Offm16 { transform: translateY(-16px); }
+.VCWrap.Off18  { transform: translateY(18px); }
+.VCWrap.Offm18 { transform: translateY(-18px); }
+.VCWrap.Off20  { transform: translateY(20px); }
+.VCWrap.Offm20 { transform: translateY(-20px); }
+.VCWrap.Off22  { transform: translateY(22px); }
+.VCWrap.Offm22 { transform: translateY(-22px); }
+.VCWrap.Off24  { transform: translateY(24px); }
+.VCWrap.Offm24 { transform: translateY(-24px); }
+.VCWrap.Off26  { transform: translateY(26px); }
+.VCWrap.Offm26 { transform: translateY(-26px); }
+.VCWrap.Off28  { transform: translateY(28px); }
+.VCWrap.Offm28 { transform: translateY(-28px); }
+.VCWrap.Off30  { transform: translateY(30px); }
+.VCWrap.Offm30 { transform: translateY(-30px); }
+.VCWrap.Off32  { transform: translateY(32px); }
+.VCWrap.Offm32 { transform: translateY(-32px); }
+.VCWrap.Off34  { transform: translateY(34px); }
+.VCWrap.Offm34 { transform: translateY(-34px); }
+.VCWrap.Off36  { transform: translateY(36px); }
+.VCWrap.Offm36 { transform: translateY(-36px); }
+.VCWrap.Off38  { transform: translateY(38px); }
+.VCWrap.Offm38 { transform: translateY(-38px); }
+.VCWrap.Off40  { transform: translateY(40px); }
+.VCWrap.Offm40 { transform: translateY(-40px); }
+.VCWrap.Off42  { transform: translateY(42px); }
+.VCWrap.Offm42 { transform: translateY(-42px); }
+.VCWrap.Off44  { transform: translateY(44px); }
+.VCWrap.Offm44 { transform: translateY(-44px); }
+.VCWrap.Off46  { transform: translateY(46px); }
+.VCWrap.Offm46 { transform: translateY(-46px); }
+.VCWrap.Off48  { transform: translateY(48px); }
+.VCWrap.Offm48 { transform: translateY(-48px); }
+.VCWrap.Off50  { transform: translateY(50px); }
+.VCWrap.Offm50 { transform: translateY(-50px); }
+.VCWrap.Off52  { transform: translateY(52px); }
+.VCWrap.Offm52 { transform: translateY(-52px); }
+.VCWrap.Off54  { transform: translateY(54px); }
+.VCWrap.Offm54 { transform: translateY(-54px); }
+.VCWrap.Off56  { transform: translateY(56px); }
+.VCWrap.Offm56 { transform: translateY(-56px); }
+.VCWrap.Off58  { transform: translateY(58px); }
+.VCWrap.Offm58 { transform: translateY(-58px); }
+.VCWrap.Off60  { transform: translateY(60px); }
+.VCWrap.Offm60 { transform: translateY(-60px); }
+.VCWrap.Off62  { transform: translateY(62px); }
+.VCWrap.Offm62 { transform: translateY(-62px); }
+.VCWrap.Off64  { transform: translateY(64px); }
+.VCWrap.Offm64 { transform: translateY(-64px); }
+.VCWrap.Off66  { transform: translateY(66px); }
+.VCWrap.Offm66 { transform: translateY(-66px); }
+.VCWrap.Off68  { transform: translateY(68px); }
+.VCWrap.Offm68 { transform: translateY(-68px); }
+.VCWrap.Off70  { transform: translateY(70px); }
+.VCWrap.Offm70 { transform: translateY(-70px); }
+.VCWrap.Off72  { transform: translateY(72px); }
+.VCWrap.Offm72 { transform: translateY(-72px); }
+.VCWrap.Off74  { transform: translateY(74px); }
+.VCWrap.Offm74 { transform: translateY(-74px); }
+.VCWrap.Off76  { transform: translateY(76px); }
+.VCWrap.Offm76 { transform: translateY(-76px); }
+.VCWrap.Off78  { transform: translateY(78px); }
+.VCWrap.Offm78 { transform: translateY(-78px); }
+.VCWrap.Off80  { transform: translateY(80px); }
+.VCWrap.Offm80 { transform: translateY(-80px); }
